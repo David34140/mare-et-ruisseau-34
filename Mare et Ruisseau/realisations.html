@@ -41,12 +41,25 @@
     .lb-next { right: 20px; top: 50%; transform: translateY(-50%); }
     .sound-bubble-btn { position: fixed; bottom: 22px; right: 22px; z-index: 200; background: rgba(255,255,255,0.88); border: 2px solid #fff; color: #062c43; padding: 11px 20px; border-radius: 45px 65px; font-weight: 700; cursor: pointer; }
     footer { text-align: center; padding: 35px 20px; color: #fff; font-weight: 700; }
-  </style>
+ 
+@media (max-width: 768px) {
+  .logo-flottant {
+    position: relative !important;
+    top: 0 !important;
+    left: 0 !important;
+    display: block;
+    margin: 15px auto 5px auto;
+    height: 110px !important;
+  }
+}
+
+
+ </style>
 </head>
 <body>
   <video class="bg-video-full" autoplay muted loop playsinline src="kois-video.mp4"></video>
   <div class="bg-water-veil"></div>
-<img src="logo.png" alt="Logo Mare & Ruisseau 34" style="position: fixed; top: 95px; left: 25px; height: 180px; width: auto; z-index: 2; pointer-events: none; filter: drop-shadow(0 4px 12px rgba(0,0,0,0.4));">
+<img src="logo.png" alt="Logo Mare & Ruisseau 34" class="logo-flottant" style="position: fixed; top: 95px; left: 25px; height: 180px; width: auto; z-index: 2; pointer-events: none; filter: drop-shadow(0 4px 12px rgba(255,255,255,0.4));">
 
 
   <header>
