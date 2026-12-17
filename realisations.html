@@ -13,11 +13,11 @@
   <meta property="og:title" content="Nos Réalisations · Mare &amp; Ruisseau 34">
   <meta property="og:description" content="Notre jardin témoin à Mèze : bassin naturel, mare et ruisseau.">
   <meta property="og:url" content="https://mare-et-ruisseau-34.fr/realisations.html">
-  <meta property="og:image" content="https://mare-et-ruisseau-34.fr/photos/31.jpg">
+  <meta property="og:image" content="https://mare-et-ruisseau-34.fr/Mare%20et%20Ruisseau/photos/31.jpg">
 
   <link rel="manifest" href="manifest.json">
-  <link rel="icon" type="image/jpeg" href="icone-app.jpg">
-  <link rel="apple-touch-icon" href="icone-app.jpg">
+  <link rel="icon" type="image/jpeg" href="Mare%20et%20Ruisseau/icone-app.jpg">
+  <link rel="apple-touch-icon" href="Mare%20et%20Ruisseau/icone-app.jpg">
   <meta name="theme-color" content="#0b0d0e">
 
   <!-- Polices Google (lien corrigé) -->
@@ -119,7 +119,7 @@
 
     <div class="featured-video-wrap">
       <div class="featured-bubble">
-        <img src="photos/31.jpg" alt="Vue d'ensemble du bassin naturel à Mèze" fetchpriority="high">
+        <img src="Mare%20et%20Ruisseau/photos/31.jpg" alt="Vue d'ensemble du bassin naturel à Mèze" fetchpriority="high">
       </div>
       <div class="photo-caption">🌿 Vue d'ensemble du bassin naturel à Mèze</div>
     </div>
@@ -129,7 +129,7 @@
     <div class="featured-video-wrap" style="margin-top: 55px;">
       <div class="featured-bubble">
         <!-- Se charge seulement quand on arrive en bas de page -->
-        <video class="lazy-video" muted loop playsinline preload="none" data-src="video-fin.mp4" aria-label="Le bassin en mouvement"></video>
+        <video class="lazy-video" muted loop playsinline preload="none" data-src="Mare%20et%20Ruisseau/video-fin.mp4" aria-label="Le bassin en mouvement"></video>
       </div>
     </div>
   </main>
@@ -143,7 +143,7 @@
 
   <footer>© 2026 Mare &amp; Ruisseau 34 · Mèze &amp; Hérault</footer>
 
-  <audio id="zen-water-audio" loop preload="none" src="ruisseau.mp3"></audio>
+  <audio id="zen-water-audio" loop preload="none" src="Mare%20et%20Ruisseau/ruisseau.mp3"></audio>
   <button id="sound-toggle" type="button" onclick="toggleWaterSound()" title="Son de l'eau" aria-label="Activer ou couper le son de l'eau">🔇</button>
 
   <script>
@@ -155,13 +155,13 @@
     for (let i = 1; i <= totalPhotos; i++) {
       const card = document.createElement('div');
       card.className = 'photo-card';
-      card.innerHTML = `<button type="button" class="photo-bubble" onclick="openLightbox(${i})" aria-label="Agrandir la photo ${i}"><img src="photos/${i}.jpg" loading="lazy" decoding="async" alt="Réalisation bassin naturel Mèze, photo ${i}"></button>`;
+      card.innerHTML = `<button type="button" class="photo-bubble" onclick="openLightbox(${i})" aria-label="Agrandir la photo ${i}"><img src="Mare%20et%20Ruisseau/photos/${i}.jpg" loading="lazy" decoding="async" alt="Réalisation bassin naturel Mèze, photo ${i}"></button>`;
       gallery.appendChild(card);
     }
 
     function openLightbox(index) {
       currentIndex = index;
-      document.getElementById('lb-img').src = `photos/${currentIndex}.jpg`;
+      document.getElementById('lb-img').src = `Mare%20et%20Ruisseau/photos/${currentIndex}.jpg`;
       document.getElementById('lightbox').classList.add('active');
     }
     function closeLightbox() { document.getElementById('lightbox').classList.remove('active'); }
@@ -169,7 +169,7 @@
       currentIndex += step;
       if (currentIndex < 1) currentIndex = totalPhotos;
       if (currentIndex > totalPhotos) currentIndex = 1;
-      document.getElementById('lb-img').src = `photos/${currentIndex}.jpg`;
+      document.getElementById('lb-img').src = `Mare%20et%20Ruisseau/photos/${currentIndex}.jpg`;
     }
     document.addEventListener('keydown', (e) => {
       if (!document.getElementById('lightbox').classList.contains('active')) return;

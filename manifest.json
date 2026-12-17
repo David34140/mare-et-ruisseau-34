@@ -1,15 +1,18 @@
 {
   "name": "Mare & Ruisseau 34",
   "short_name": "Mare & Ruisseau",
+  "description": "Création de mares, ruisseaux et cascades à Mèze et dans l'Hérault.",
+  "lang": "fr",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "background_color": "#083344",
   "theme_color": "#083344",
   "icons": [
     {
-      "src": "icone-app.jpg",
+      "src": "Mare%20et%20Ruisseau/icone-app.jpg",
       "sizes": "512x512",
-      "purpose": "any maskable"
+      "type": "image/jpeg",
+      "purpose": "any"
     }
   ]
 }
