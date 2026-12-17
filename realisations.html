@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos Réalisations · Mare &amp; Ruisseau 34 · Bassin naturel à Mèze</title>
+  <meta name="description" content="Photos de nos réalisations : bassin naturel, mare et ruisseau dans notre jardin témoin à Mèze (Hérault). Découvrez le travail de Mare & Ruisseau 34.">
+  <link rel="canonical" href="https://mare-et-ruisseau-34.fr/realisations.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Mare &amp; Ruisseau 34">
+  <meta property="og:title" content="Nos Réalisations · Mare &amp; Ruisseau 34">
+  <meta property="og:description" content="Notre jardin témoin à Mèze : bassin naturel, mare et ruisseau.">
+  <meta property="og:url" content="https://mare-et-ruisseau-34.fr/realisations.html">
+  <meta property="og:image" content="https://mare-et-ruisseau-34.fr/photos/31.jpg">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/jpeg" href="icone-app.jpg">
+  <link rel="apple-touch-icon" href="icone-app.jpg">
+  <meta name="theme-color" content="#0b0d0e">
+
+  <!-- Polices Google (lien corrigé) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: #0b0d0e; }
+    body { font-family: 'Nunito', sans-serif; color: #062c43; line-height: 1.65; overflow-x: hidden; }
+    h1, h2, h3, .logo { font-family: 'Comfortaa', sans-serif; }
+
+    /* Logo MR blanc */
+    .logo-flottant {
+      position: fixed; top: 95px; left: 25px; height: 180px; width: auto; z-index: 2; pointer-events: none;
+      filter: brightness(0) invert(1) drop-shadow(0 4px 12px rgba(255,255,255,0.25));
+    }
+
+    header { position: sticky; top: 14px; z-index: 100; max-width: 1140px; margin: 0 auto; padding: 0 16px; }
+    .nav-drop { background: rgba(255,255,255,0.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1.5px solid #fff; border-radius: 50px 70px 55px 65px; padding: 13px 26px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .logo { font-size: 1.3rem; font-weight: 700; color: #062c43; text-decoration: none; }
+    .logo span { color: #00a896; }
+    nav ul { list-style: none; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+    nav a { text-decoration: none; color: #062c43; font-weight: 700; font-size: 0.94rem; }
+    .nav-cta { background: linear-gradient(135deg, #00a896, #05668d); color: #fff !important; padding: 10px 20px; border-radius: 40px 60px; }
+
+    main { max-width: 1140px; margin: 45px auto; padding: 0 20px; position: relative; z-index: 1; }
+
+    /* Bulle titre : fond blanc, texte noir */
+    .section-pill { background: rgba(255,255,255,0.9); border: 2px solid #fff; border-radius: 48px 85px 55px 75px; padding: 30px 38px; text-align: center; max-width: 780px; margin: 0 auto 45px; }
+    .section-pill h1 { color: #0b0d0e; font-size: 1.9rem; margin-bottom: 8px; }
+    .section-pill p { color: #0b0d0e; }
+
+    .featured-video-wrap { max-width: 760px; margin: 0 auto 55px; text-align: center; }
+    .featured-bubble { width: 100%; height: 390px; overflow: hidden; border: 6px solid #fff; border-radius: 58% 42% 46% 54% / 52% 60% 40% 48%; box-shadow: 0 22px 50px rgba(0,0,0,0.3); background: #0e7490; }
+    .featured-bubble img, .featured-bubble video { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .photo-caption { display: inline-block; background: rgba(255,255,255,0.92); padding: 9px 20px; border-radius: 40px 60px; font-weight: 700; color: #062c43; font-size: 0.93rem; margin-top: 14px; }
+
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 32px; }
+    .photo-card { text-align: center; }
+    .photo-bubble { display: block; width: 100%; height: 270px; overflow: hidden; border: 5px solid #fff; box-shadow: 0 16px 36px rgba(0,0,0,0.25); background: #0e7490; cursor: zoom-in; padding: 0; }
+    .photo-card:nth-child(4n+1) .photo-bubble { border-radius: 56% 44% 38% 62% / 52% 62% 38% 48%; }
+    .photo-card:nth-child(4n+2) .photo-bubble { border-radius: 42% 58% 62% 38% / 48% 38% 62% 52%; margin-top: 20px; }
+    .photo-card:nth-child(4n+3) .photo-bubble { border-radius: 62% 38% 50% 50% / 44% 58% 42% 56%; }
+    .photo-card:nth-child(4n+4) .photo-bubble { border-radius: 46% 54% 40% 60% / 58% 44% 56% 42%; margin-top: 20px; }
+    .photo-bubble img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+    .photo-bubble:hover img { transform: scale(1.06); }
+
+    .lightbox { display: none; position: fixed; inset: 0; z-index: 999; background: rgba(4, 24, 38, 0.92); backdrop-filter: blur(8px); align-items: center; justify-content: center; padding: 20px; }
+    .lightbox.active { display: flex; }
+    .lightbox img { max-width: 90vw; max-height: 82vh; border-radius: 24px; border: 4px solid #fff; }
+    .lb-close, .lb-prev, .lb-next { position: fixed; background: rgba(255,255,255,0.9); color: #062c43; border: none; font-size: 1.6rem; font-weight: 700; width: 48px; height: 48px; border-radius: 50%; cursor: pointer; }
+    .lb-close { top: 20px; right: 24px; }
+    .lb-prev { left: 20px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 20px; top: 50%; transform: translateY(-50%); }
+
+    #sound-toggle {
+      position: fixed; top: 88px; right: 22px; z-index: 200; width: 48px; height: 48px; padding: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border: 2px solid #ffffff; border-radius: 54% 46% 48% 52% / 52% 58% 42% 48%;
+      font-size: 1.35rem; cursor: pointer; box-shadow: 0 10px 25px rgba(5,102,141,0.22);
+    }
+
+    footer { text-align: center; padding: 35px 20px; color: #fff; font-weight: 700; }
+
+    @media (max-width: 768px) {
+      header { position: relative; top: 0; }
+      .logo-flottant { position: relative; top: 0; left: 0; display: block; margin: 15px auto 5px auto; height: 110px; }
+      .featured-bubble { height: 280px; }
+      .photo-card:nth-child(4n+2) .photo-bubble, .photo-card:nth-child(4n+4) .photo-bubble { margin-top: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <img src="logo.png" alt="Logo Mare & Ruisseau 34" class="logo-flottant" width="180" height="180">
+
+  <header>
+    <div class="nav-drop">
+      <a href="index.html" class="logo">💧 Mare &amp; Ruisseau <span>34</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html#univers">Nos bulles</a></li>
+          <li><a href="realisations.html" aria-current="page">Réalisations</a></li>
+          <li><a href="index.html#secteur">Hérault (34)</a></li>
+          <li><a href="index.html#contact" class="nav-cta">Imaginer mon projet</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="section-pill">
+      <h1>Nos Réalisations · Jardin témoin à Mèze</h1>
+      <p>Cliquez sur chaque bulle pour agrandir les photos de notre bassin vivant.</p>
+    </div>
+
+    <div class="featured-video-wrap">
+      <div class="featured-bubble">
+        <img src="photos/31.jpg" alt="Vue d'ensemble du bassin naturel à Mèze" fetchpriority="high">
+      </div>
+      <div class="photo-caption">🌿 Vue d'ensemble du bassin naturel à Mèze</div>
+    </div>
+
+    <div class="gallery-grid" id="gallery"></div>
+
+    <div class="featured-video-wrap" style="margin-top: 55px;">
+      <div class="featured-bubble">
+        <!-- Se charge seulement quand on arrive en bas de page -->
+        <video class="lazy-video" muted loop playsinline preload="none" data-src="video-fin.mp4" aria-label="Le bassin en mouvement"></video>
+      </div>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <button class="lb-close" type="button" onclick="closeLightbox()" aria-label="Fermer">✕</button>
+    <button class="lb-prev" type="button" onclick="changePhoto(-1)" aria-label="Photo précédente">‹</button>
+    <img id="lb-img" src="" alt="Agrandissement réalisation">
+    <button class="lb-next" type="button" onclick="changePhoto(1)" aria-label="Photo suivante">›</button>
+  </div>
+
+  <footer>© 2026 Mare &amp; Ruisseau 34 · Mèze &amp; Hérault</footer>
+
+  <audio id="zen-water-audio" loop preload="none" src="ruisseau.mp3"></audio>
+  <button id="sound-toggle" type="button" onclick="toggleWaterSound()" title="Son de l'eau" aria-label="Activer ou couper le son de l'eau">🔇</button>
+
+  <script>
+    /* Galerie */
+    const totalPhotos = 30;
+    const gallery = document.getElementById('gallery');
+    let currentIndex = 1;
+
+    for (let i = 1; i <= totalPhotos; i++) {
+      const card = document.createElement('div');
+      card.className = 'photo-card';
+      card.innerHTML = `<button type="button" class="photo-bubble" onclick="openLightbox(${i})" aria-label="Agrandir la photo ${i}"><img src="photos/${i}.jpg" loading="lazy" decoding="async" alt="Réalisation bassin naturel Mèze, photo ${i}"></button>`;
+      gallery.appendChild(card);
+    }
+
+    function openLightbox(index) {
+      currentIndex = index;
+      document.getElementById('lb-img').src = `photos/${currentIndex}.jpg`;
+      document.getElementById('lightbox').classList.add('active');
+    }
+    function closeLightbox() { document.getElementById('lightbox').classList.remove('active'); }
+    function changePhoto(step) {
+      currentIndex += step;
+      if (currentIndex < 1) currentIndex = totalPhotos;
+      if (currentIndex > totalPhotos) currentIndex = 1;
+      document.getElementById('lb-img').src = `photos/${currentIndex}.jpg`;
+    }
+    document.addEventListener('keydown', (e) => {
+      if (!document.getElementById('lightbox').classList.contains('active')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') changePhoto(1);
+      if (e.key === 'ArrowLeft') changePhoto(-1);
+    });
+
+    /* Vidéo de fin : chargée seulement quand elle devient visible */
+    const lazyVideos = document.querySelectorAll('.lazy-video');
+    function startVideo(v) {
+      if (!v.src) { v.src = v.dataset.src; }
+      v.play().catch(() => {});
+    }
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) { startVideo(entry.target); }
+          else if (entry.target.src) { entry.target.pause(); }
+        });
+      }, { rootMargin: '200px' });
+      lazyVideos.forEach((v) => obs.observe(v));
+    } else {
+      lazyVideos.forEach(startVideo);
+    }
+
+    /* Son du ruisseau */
+    const audio = document.getElementById('zen-water-audio');
+    const btn = document.getElementById('sound-toggle');
+    audio.volume = 0.35;
+    let isPlaying = false;
+
+    function updateButton() { btn.textContent = isPlaying ? '🔊' : '🔇'; }
+    function playSound() {
+      audio.play().then(() => { isPlaying = true; updateButton(); }).catch(() => {});
+    }
+    function toggleWaterSound() {
+      if (isPlaying) { audio.pause(); isPlaying = false; updateButton(); }
+      else { playSound(); }
+    }
+    document.addEventListener('click', function startOnFirstClick(e) {
+      if (!isPlaying && e.target !== btn) { playSound(); }
+      document.removeEventListener('click', startOnFirstClick);
+    });
+  </script>
+
+</body>
+</html>

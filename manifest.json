@@ -1,0 +1,15 @@
+{
+  "name": "Mare & Ruisseau 34",
+  "short_name": "Mare & Ruisseau",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#083344",
+  "icons": [
+    {
+      "src": "icone-app.jpg",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
